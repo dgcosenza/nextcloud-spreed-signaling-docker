@@ -23,7 +23,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/dgcosenza/nextcloud-spreed-signaling-docker?logo=github)](https://github.com/dgcosenza/nextcloud-spreed-signaling-docker/commits/main)
 [![Docker Pulls](https://img.shields.io/docker/pulls/dgcosenza/nextcloud-spreed-signaling?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/nextcloud-spreed-signaling)
 [![Docker Image Size](https://img.shields.io/docker/image-size/dgcosenza/nextcloud-spreed-signaling/latest?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/nextcloud-spreed-signaling)
-[![Registries: Docker Hub + GHCR](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/nextcloud-spreed-signaling-docker/pkgs/container/nextcloud-spreed-signaling)
+[![Registries: Docker Hub + GHCR + GitLab](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR%20%2B%20GitLab-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/nextcloud-spreed-signaling-docker/pkgs/container/nextcloud-spreed-signaling)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/nextcloud-spreed-signaling-docker/blob/main/LICENSE)
 [![Upstream License](https://img.shields.io/badge/upstream-AGPL--3.0--or--later-green?logo=opensourceinitiative&logoColor=white)](https://github.com/strukturag/nextcloud-spreed-signaling/blob/master/LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/nextcloud-spreed-signaling-docker?logo=github)](https://github.com/dgcosenza/nextcloud-spreed-signaling-docker/issues)
@@ -33,6 +33,7 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 
 - **Docker Hub:** [`dgcosenza/nextcloud-spreed-signaling`](https://hub.docker.com/r/dgcosenza/nextcloud-spreed-signaling)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/nextcloud-spreed-signaling`](https://github.com/dgcosenza/nextcloud-spreed-signaling-docker/pkgs/container/nextcloud-spreed-signaling) (identical signed multi-arch digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/nextcloud-spreed-signaling`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
 - **Source Repository:** [`dgcosenza/nextcloud-spreed-signaling-docker`](https://github.com/dgcosenza/nextcloud-spreed-signaling-docker)
 - **Upstream Application:** [`strukturag/nextcloud-spreed-signaling`](https://github.com/strukturag/nextcloud-spreed-signaling) (`AGPL-3.0-or-later`)
 
@@ -61,6 +62,7 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Last verified build (UTC) | `2026-11-30` |
 | Published multi-arch digest | `dgcosenza/nextcloud-spreed-signaling@sha256:a1b6a82547acb7b26e0be3a10584b6eac15436968108a59a61999e1e3c5964df` |
 | GHCR mirror | `ghcr.io/dgcosenza/nextcloud-spreed-signaling@sha256:a1b6a82547acb7b26e0be3a10584b6eac15436968108a59a61999e1e3c5964df` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud-spreed-signaling@sha256:a1b6a82547acb7b26e0be3a10584b6eac15436968108a59a61999e1e3c5964df` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (15 upstream-unfixed) |
 
