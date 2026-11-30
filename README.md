@@ -58,9 +58,9 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 53.0 MB, arm64: 52.1 MB` |
-| Last verified build (UTC) | `2026-11-29` |
-| Published multi-arch digest | `dgcosenza/nextcloud-spreed-signaling@sha256:4ab94358a2b0c2746132a08f99ff928f801aa53c67806eb7de65746ea7c19807` |
-| GHCR mirror | `ghcr.io/dgcosenza/nextcloud-spreed-signaling@sha256:4ab94358a2b0c2746132a08f99ff928f801aa53c67806eb7de65746ea7c19807` |
+| Last verified build (UTC) | `2026-11-30` |
+| Published multi-arch digest | `dgcosenza/nextcloud-spreed-signaling@sha256:a1b6a82547acb7b26e0be3a10584b6eac15436968108a59a61999e1e3c5964df` |
+| GHCR mirror | `ghcr.io/dgcosenza/nextcloud-spreed-signaling@sha256:a1b6a82547acb7b26e0be3a10584b6eac15436968108a59a61999e1e3c5964df` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (15 upstream-unfixed) |
 
