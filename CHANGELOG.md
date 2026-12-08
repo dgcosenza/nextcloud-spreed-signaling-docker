@@ -6,6 +6,15 @@ All notable changes to this image are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and image tags track
 the upstream `strukturag/nextcloud-spreed-signaling` release version.
 
+## [2.2.0] - 2026-12-08
+
+### Automated Daily Build
+- Verified components: nextcloud-spreed-signaling `v2.2.0`, Go toolchain `1.26.11`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (13 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/nextcloud-spreed-signaling@sha256:b657401ff93f225530e0a10a82165302b48bea50cbb705976197c03cafbb5718` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [2.2.0] - 2026-12-07
 
 ### Automated Daily Build
