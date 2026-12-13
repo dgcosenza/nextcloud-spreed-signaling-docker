@@ -48,12 +48,12 @@ done
 test "$(docker inspect -f '{{.State.Health.Status}}' "$NAME")" = "healthy"
 test "$(docker exec "$NAME" id -u)" = "850"
 test "$(docker exec "$NAME" id -g)" = "850"
-docker exec "$NAME" ps -o user= -C nextcloud-spreed-signaling | grep -q 'spreedbackend'
+docker exec "$NAME" ps -o user= -C nextcloud-spreed-signaling | grep 'spreedbackend' >/dev/null
 
 welcome="$(docker exec "$NAME" wget -q -O - http://127.0.0.1:8080/api/v1/welcome)"
 echo "welcome: ${welcome}"
-printf '%s' "$welcome" | grep -q '"nextcloud-spreed-signaling"'
-printf '%s' "$welcome" | grep -q '"version"'
+grep -q '"nextcloud-spreed-signaling"' <<< "$welcome"
+grep -q '"version"' <<< "$welcome"
 docker exec "$NAME" /usr/bin/nextcloud-spreed-signaling -version
 
 echo "== 2. Hardened rootless + read-only rootfs run (CONFIG=/tmp/server.conf)"
