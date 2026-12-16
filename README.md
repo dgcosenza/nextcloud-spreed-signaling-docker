@@ -60,9 +60,9 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 53.1 MB, arm64: 52.1 MB` |
 | Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/nextcloud-spreed-signaling@sha256:e5104a1d59d6680600c6400ed0b3efebc08dc61317f905d71e1c87986b30391b` |
-| GHCR mirror | `ghcr.io/dgcosenza/nextcloud-spreed-signaling@sha256:e5104a1d59d6680600c6400ed0b3efebc08dc61317f905d71e1c87986b30391b` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud-spreed-signaling@sha256:e5104a1d59d6680600c6400ed0b3efebc08dc61317f905d71e1c87986b30391b` |
+| Published multi-arch digest | `dgcosenza/nextcloud-spreed-signaling@sha256:363816830475514dbb747f9fd4ab932cb321d4e59b5f8e3f7a46eff0b9654e70` |
+| GHCR mirror | `ghcr.io/dgcosenza/nextcloud-spreed-signaling@sha256:363816830475514dbb747f9fd4ab932cb321d4e59b5f8e3f7a46eff0b9654e70` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud-spreed-signaling@sha256:363816830475514dbb747f9fd4ab932cb321d4e59b5f8e3f7a46eff0b9654e70` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (14 upstream-unfixed) |
 
