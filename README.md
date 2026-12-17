@@ -59,14 +59,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 53.1 MB, arm64: 52.1 MB` |
-| Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/nextcloud-spreed-signaling@sha256:363816830475514dbb747f9fd4ab932cb321d4e59b5f8e3f7a46eff0b9654e70` |
-| GHCR mirror | `ghcr.io/dgcosenza/nextcloud-spreed-signaling@sha256:363816830475514dbb747f9fd4ab932cb321d4e59b5f8e3f7a46eff0b9654e70` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud-spreed-signaling@sha256:363816830475514dbb747f9fd4ab932cb321d4e59b5f8e3f7a46eff0b9654e70` |
+| Last verified build (UTC) | `2026-12-17` |
+| Published multi-arch digest | `dgcosenza/nextcloud-spreed-signaling@sha256:6e320ef0d46cc877084c316d5e741ee1740145061a4a3ba20228b2b1cfafeaff` |
+| GHCR mirror | `ghcr.io/dgcosenza/nextcloud-spreed-signaling@sha256:6e320ef0d46cc877084c316d5e741ee1740145061a4a3ba20228b2b1cfafeaff` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud-spreed-signaling@sha256:6e320ef0d46cc877084c316d5e741ee1740145061a4a3ba20228b2b1cfafeaff` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (14 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (15 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-58471`, `CVE-2026-58472`, `CVE-2026-76642`, `CVE-2026-78408` (+4 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-58471`, `CVE-2026-58472`, `CVE-2026-76642` (+5 more in CI artifacts).
 <!-- versions:end -->
 
 ---
