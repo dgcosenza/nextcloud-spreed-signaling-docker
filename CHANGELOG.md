@@ -6,6 +6,20 @@ All notable changes to this image are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and image tags track
 the upstream `strukturag/nextcloud-spreed-signaling` release version.
 
+## [2.2.1] - 2026-12-18
+
+### Automated Daily Build
+- Verified components: nextcloud-spreed-signaling `v2.2.1`, Go toolchain `1.27.5`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Validate federated join auth if required by Talk. [#1416](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1416)
+  - Keep subscribers on lower simulcast substream for a while after a fallback. [#1427](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1427)
+  - Reload more settings files on SIGHUP. [#1432](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1432)
+  - docker: Attach SBOMs of the images as attestations when pushing. [#1433](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1433)
+  - Support reload for timeouts and other settings [#1434](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1434)
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (15 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/nextcloud-spreed-signaling@sha256:be4912745fb2409beff89e4c41b3be5b1a7633e97ab9a210c6e45211084293f4` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [2.2.0] - 2026-12-17
 
 ### Automated Daily Build

@@ -55,17 +55,24 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| nextcloud-spreed-signaling | `v2.2.0` |
+| nextcloud-spreed-signaling | `v2.2.1` |
 | Go toolchain | `1.27.5` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Compressed size (per arch) | `amd64: 53.1 MB, arm64: 52.1 MB` |
-| Last verified build (UTC) | `2026-12-17` |
-| Published multi-arch digest | `dgcosenza/nextcloud-spreed-signaling@sha256:6e320ef0d46cc877084c316d5e741ee1740145061a4a3ba20228b2b1cfafeaff` |
-| GHCR mirror | `ghcr.io/dgcosenza/nextcloud-spreed-signaling@sha256:6e320ef0d46cc877084c316d5e741ee1740145061a4a3ba20228b2b1cfafeaff` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud-spreed-signaling@sha256:6e320ef0d46cc877084c316d5e741ee1740145061a4a3ba20228b2b1cfafeaff` |
+| Compressed size (per arch) | `amd64: 53.3 MB, arm64: 52.3 MB` |
+| Last verified build (UTC) | `2026-12-18` |
+| Published multi-arch digest | `dgcosenza/nextcloud-spreed-signaling@sha256:be4912745fb2409beff89e4c41b3be5b1a7633e97ab9a210c6e45211084293f4` |
+| GHCR mirror | `ghcr.io/dgcosenza/nextcloud-spreed-signaling@sha256:be4912745fb2409beff89e4c41b3be5b1a7633e97ab9a210c6e45211084293f4` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud-spreed-signaling@sha256:be4912745fb2409beff89e4c41b3be5b1a7633e97ab9a210c6e45211084293f4` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (15 upstream-unfixed) |
+
+**Recent upstream changes:**
+- Validate federated join auth if required by Talk. [#1416](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1416)
+- Keep subscribers on lower simulcast substream for a while after a fallback. [#1427](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1427)
+- Reload more settings files on SIGHUP. [#1432](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1432)
+- docker: Attach SBOMs of the images as attestations when pushing. [#1433](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1433)
+- Support reload for timeouts and other settings [#1434](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1434)
 
 Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-58471`, `CVE-2026-58472`, `CVE-2026-76642` (+5 more in CI artifacts).
 <!-- versions:end -->
