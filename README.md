@@ -60,21 +60,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 53.3 MB, arm64: 52.3 MB` |
-| Last verified build (UTC) | `2026-12-18` |
-| Published multi-arch digest | `dgcosenza/nextcloud-spreed-signaling@sha256:be4912745fb2409beff89e4c41b3be5b1a7633e97ab9a210c6e45211084293f4` |
-| GHCR mirror | `ghcr.io/dgcosenza/nextcloud-spreed-signaling@sha256:be4912745fb2409beff89e4c41b3be5b1a7633e97ab9a210c6e45211084293f4` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud-spreed-signaling@sha256:be4912745fb2409beff89e4c41b3be5b1a7633e97ab9a210c6e45211084293f4` |
+| Last verified build (UTC) | `2026-12-19` |
+| Published multi-arch digest | `dgcosenza/nextcloud-spreed-signaling@sha256:24eabd35c5c1ac0f87bf58e9d320e503c54b5c03c4cd0f8eede6e7155ab23448` |
+| GHCR mirror | `ghcr.io/dgcosenza/nextcloud-spreed-signaling@sha256:24eabd35c5c1ac0f87bf58e9d320e503c54b5c03c4cd0f8eede6e7155ab23448` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud-spreed-signaling@sha256:24eabd35c5c1ac0f87bf58e9d320e503c54b5c03c4cd0f8eede6e7155ab23448` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (15 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (17 upstream-unfixed) |
 
-**Recent upstream changes:**
-- Validate federated join auth if required by Talk. [#1416](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1416)
-- Keep subscribers on lower simulcast substream for a while after a fallback. [#1427](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1427)
-- Reload more settings files on SIGHUP. [#1432](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1432)
-- docker: Attach SBOMs of the images as attestations when pushing. [#1433](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1433)
-- Support reload for timeouts and other settings [#1434](https://github.com/strukturag/nextcloud-spreed-signaling/pull/1434)
-
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-58471`, `CVE-2026-58472`, `CVE-2026-76642` (+5 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-154739`, `CVE-2026-154740`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-58471` (+7 more in CI artifacts).
 <!-- versions:end -->
 
 ---
