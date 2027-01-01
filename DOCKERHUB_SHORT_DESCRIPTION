@@ -1,1 +1,1 @@
-Hardened Debian 13 build of Nextcloud Talk HPB signaling server from official Go source.
+Nextcloud Talk HPB WebRTC signaling server for scalable video calls. Hardened Debian 13, 0 CVEs.
